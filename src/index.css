@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-navy: #16243b;
+    --bg-navy-soft: #1f3454;
+    --accent-terracotta: #b84a24;
+    --accent-terracotta-dark: #983a1a;
+    --accent-gold: #d99b26;
+    --accent-gold-bright: #f2b94b;
+    --surface-page: #fdfbf7;
+    --surface-card: #ffffff;
+    --surface-muted: #f4efe4;
+    --ink-primary: #16243b;
+    --ink-secondary: #4b5565;
+    --border-hairline: #e6dec8;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 96px;
+    font-family: 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--surface-page);
+    color: var(--ink-primary);
+    line-height: 1.7;
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  summary:focus-visible {
+    outline: 3px solid var(--accent-gold);
+    outline-offset: 3px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

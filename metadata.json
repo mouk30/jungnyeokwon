@@ -1,0 +1,6 @@
+{
+  "name": "정력원 | 남성활력건강 매거진",
+  "description": "40~60대 남성의 식사·움직임·수면·생활과 안전을 다루는 프리미엄 스포츠 라이프스타일 건강 매거진. 공식 출처와 제품 주의사항을 판매 유도 없이 안내합니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

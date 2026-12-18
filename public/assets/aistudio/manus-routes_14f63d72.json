@@ -1,0 +1,52 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "title": "정력원 | 남성활력건강 매거진"
+    },
+    {
+      "path": "/walking.html",
+      "title": "산책을 오래 이어가려면, 나갈 길부터 정하세요"
+    },
+    {
+      "path": "/strength.html",
+      "title": "걷기에 근력과 균형을 더하는 생활 계획"
+    },
+    {
+      "path": "/balanced-meal.html",
+      "title": "혼자 먹는 한 끼, 냉장고 재료부터 조합하세요"
+    },
+    {
+      "path": "/less-salt.html",
+      "title": "국물과 양념, 영양표를 함께 살피는 식탁"
+    },
+    {
+      "path": "/sleep-rhythm.html",
+      "title": "잠이 흔들리는 날, 기상시간부터 기록하세요"
+    },
+    {
+      "path": "/evening-habits.html",
+      "title": "저녁의 커피와 술, 침실의 화면을 돌아보세요"
+    },
+    {
+      "path": "/medicine-list.html",
+      "title": "병원에 가져갈 복용약 목록, 포장과 함께 정리하기"
+    },
+    {
+      "path": "/label-check.html",
+      "title": "영양제·성기능 제품, 광고보다 표시를 먼저 확인하세요"
+    },
+    {
+      "path": "/products.html",
+      "title": "제품 설명과 주의사항"
+    },
+    {
+      "path": "/principles.html",
+      "title": "편집 원칙과 운영 안내"
+    },
+    {
+      "path": "/sources.html",
+      "title": "공식 출처와 확인 범위"
+    }
+  ]
+}
